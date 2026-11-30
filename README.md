@@ -1,41 +1,10 @@
-# 🧮 String Calculator – Java
+# 🧮 Java String Calculator
 
-<p align="center">
-  A Java console calculator that reads an expression and evaluates one arithmetic operation.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-26-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 26"/>
-  <img src="https://img.shields.io/badge/Maven-Build_Tool-C71A36?style=for-the-badge" alt="Maven Build_Tool"/>
-  <img src="https://img.shields.io/badge/Console-Java_Application-3776AB?style=for-the-badge" alt="Console Java_Application"/>
-</p>
+> A Java-based String Calculator project that parses mathematical expressions entered as a single string and performs the requested arithmetic operation.
 
 ---
 
-## 📌 About the Project
-
-The system accepts a mathematical expression such as `18+9`, identifies the operator and operands, performs the calculation, and displays the result.
-
-It allows the system to:
-
-- Read a mathematical expression as a String.
-- Detect the arithmetic operator.
-- Extract the two operands.
-- Convert the operands from String to numeric values.
-- Perform the requested arithmetic operation.
-- Display the calculated result.
-
----
-
-## ✨ Key Features
-
-- 📋 Parse addition, subtraction, multiplication, and division.
-- ⚙️ Accept decimal operands and ordinary spaces.
-- 📊 Display a message for division by zero.
-
----
-
-## 🚀 First demo
+## 🧪 Try these inputs
 
 | Input | Console result |
 |---|---|
@@ -50,7 +19,46 @@ The parser removes ordinary spaces and uses `double` values. Enter one operation
 
 ---
 
-## 🧠 Java Concepts Applied
+## 📌 Project Overview
+
+The system accepts a mathematical expression such as `18+9`, identifies the operator and operands, performs the calculation, and displays the result.
+
+It allows the system to:
+
+- Read a mathematical expression as a String.
+- Detect the arithmetic operator.
+- Extract the two operands.
+- Convert the operands from String to numeric values.
+- Perform the requested arithmetic operation.
+- Display the calculated result.
+
+---
+
+## ✨ Features
+
+- 📝 Read mathematical expressions as Strings.
+- 🔍 Detect arithmetic operators.
+- 🔢 Extract and convert operands.
+- ➕ Perform addition.
+- ➖ Perform subtraction.
+- ✖️ Perform multiplication.
+- ➗ Perform division.
+- 📊 Display the calculated result.
+
+---
+
+## ➕ Supported Operations
+
+| Operator | Description |
+|----------|-------------|
+| `+` | Addition |
+| `-` | Subtraction |
+| `*` | Multiplication |
+| `/` | Division |
+
+---
+
+## 🧠 Java Concepts Demonstrated
 
 - Strings
 - Variables
@@ -62,52 +70,78 @@ The parser removes ordinary spaces and uses `double` values. Enter one operation
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Technologies Used
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Maven-Build_Tool-C71A36?style=for-the-badge" alt="Maven Build_Tool"/>
-  <img src="https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository"/>
-</p>
+<div align="center">
 
-Maven compiles the Java sources.
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+</div>
 
 ---
 
-## 📂 Project Structure
+## 🏗️ Project Structure
+
+The project is a Java Maven project:
 
 ```text
 StringCalculator/
-├── src/main/java/com/mycompany/stringcalculator/
-│   └── StringCalculator.java
+├── src/
+│   └── main/
+│       └── java/
+│           └── ...
 ├── pom.xml
-└── README.md
+├── README.md
+└── .gitignore
+```
+
+---
+
+## 💡 Example
+
+**Input:**
+
+```text
+Enter equation: 18+9
+```
+
+**Output:**
+
+```text
+Result = 27.0
 ```
 
 ---
 
 ## ▶️ How to Run
 
-### Prerequisites
-
-- JDK 26
-- Maven
-
-### Run from the terminal
-
-```bash
-git clone https://github.com/SymbianDevAhmed/StringCalculator.git
-cd StringCalculator
-mvn compile
-java -cp target/classes com.mycompany.stringcalculator.StringCalculator
-```
-
-In a Java IDE, open `pom.xml` and run [`com.mycompany.stringcalculator.StringCalculator`](src/main/java/com/mycompany/stringcalculator/StringCalculator.java).
+1. Clone or download the repository.
+2. Open the project in IntelliJ IDEA.
+3. Configure Maven with JDK 26.
+4. Open [`StringCalculator.java`](src/main/java/com/mycompany/stringcalculator/StringCalculator.java).
+5. Run the `main()` method.
+6. Enter a mathematical expression when prompted.
+7. The calculated result will be displayed in the console.
 
 ---
 
-## 🎯 Learning Objectives
+## 🎯 Learning Objective
 
-- Practise string parsing, numeric conversion, branching, and arithmetic.
+The purpose of this project is to strengthen practical understanding of Java fundamentals by building a simple String-based calculator.
+
+The project provides practical experience with:
+
+- Working with Strings.
+- Parsing mathematical expressions.
+- Using conditional statements.
+- Applying arithmetic operators.
+- Converting String values to numeric values.
+- Creating and using methods.
+- Working with Maven projects.
 
 ---
 
